@@ -1,0 +1,45 @@
+raw_cell_id,study_id,l9_run,temperature_c,contact_time_min,thickness_mm,bacteria_species,tissue_type_raw,log10_reduction,is_printing_duplicate_drop,audit_note
+P02_RAW_01,P02,1,4.0,30.0,2.0,E_coli,muscle,0.08,0,"Table 5 p.12 clean L9 run 1 (muscle, E_coli)"
+P02_RAW_02,P02,1,4.0,30.0,2.0,S_aureus,muscle,0.02,0,"Table 5 p.12 clean L9 run 1 (muscle, S_aureus)"
+P02_RAW_03,P02,1,4.0,30.0,2.0,E_coli,rough_skin,0.2,0,"Table 5 p.12 clean L9 run 1 (rough_skin, E_coli)"
+P02_RAW_04,P02,1,4.0,30.0,2.0,S_aureus,rough_skin,0.11,0,"Table 5 p.12 clean L9 run 1 (rough_skin, S_aureus)"
+P02_RAW_05,P02,2,4.0,45.0,3.0,E_coli,muscle,0.15,0,"Table 5 p.12 clean L9 run 2 (muscle, E_coli)"
+P02_RAW_06,P02,2,4.0,45.0,3.0,S_aureus,muscle,0.1,0,"Table 5 p.12 clean L9 run 2 (muscle, S_aureus)"
+P02_RAW_07,P02,2,4.0,45.0,3.0,E_coli,rough_skin,0.34,0,"Table 5 p.12 clean L9 run 2 (rough_skin, E_coli)"
+P02_RAW_08,P02,2,4.0,45.0,3.0,S_aureus,rough_skin,0.3,0,"Table 5 p.12 clean L9 run 2 (rough_skin, S_aureus)"
+P02_RAW_09,P02,3,4.0,60.0,4.0,E_coli,muscle,0.18,0,"Table 5 p.12 clean L9 run 3 (muscle, E_coli)"
+P02_RAW_10,P02,3,4.0,60.0,4.0,S_aureus,muscle,0.16,0,"Table 5 p.12 clean L9 run 3 (muscle, S_aureus)"
+P02_RAW_11,P02,3,4.0,60.0,4.0,E_coli,rough_skin,0.43,0,"Table 5 p.12 clean L9 run 3 (rough_skin, E_coli)"
+P02_RAW_12,P02,3,4.0,60.0,4.0,S_aureus,rough_skin,0.35,0,"Table 5 p.12 clean L9 run 3 (rough_skin, S_aureus)"
+P02_RAW_13,P02,4,25.0,30.0,3.0,E_coli,muscle,0.1,0,"Table 5 p.12 clean L9 run 4 (muscle, E_coli)"
+P02_RAW_14,P02,4,25.0,30.0,3.0,S_aureus,muscle,0.08,0,"Table 5 p.12 clean L9 run 4 (muscle, S_aureus)"
+P02_RAW_15,P02,4,25.0,30.0,3.0,E_coli,rough_skin,0.35,0,"Table 5 p.12 clean L9 run 4 (rough_skin, E_coli)"
+P02_RAW_16,P02,4,25.0,30.0,3.0,S_aureus,rough_skin,0.29,0,"Table 5 p.12 clean L9 run 4 (rough_skin, S_aureus)"
+P02_RAW_17,P02,5,25.0,45.0,4.0,E_coli,muscle,0.2,0,"Table 5 p.12 clean L9 run 5 (muscle, E_coli)"
+P02_RAW_18,P02,5,25.0,45.0,4.0,S_aureus,muscle,0.16,0,"Table 5 p.12 clean L9 run 5 (muscle, S_aureus)"
+P02_RAW_19,P02,5,25.0,45.0,4.0,E_coli,rough_skin,0.52,0,"Table 5 p.12 clean L9 run 5 (rough_skin, E_coli)"
+P02_RAW_20,P02,5,25.0,45.0,4.0,S_aureus,rough_skin,0.39,0,"Table 5 p.12 clean L9 run 5 (rough_skin, S_aureus)"
+P02_RAW_21,P02,6,25.0,60.0,2.0,E_coli,muscle,0.11,0,"Table 5 p.12 clean L9 run 6 (muscle, E_coli)"
+P02_RAW_22,P02,6,25.0,60.0,2.0,S_aureus,muscle,0.07,0,"Table 5 p.12 clean L9 run 6 (muscle, S_aureus)"
+P02_RAW_23,P02,6,25.0,60.0,2.0,E_coli,rough_skin,0.32,0,"Table 5 p.12 clean L9 run 6 (rough_skin, E_coli)"
+P02_RAW_24,P02,6,25.0,60.0,2.0,S_aureus,rough_skin,0.24,0,"Table 5 p.12 clean L9 run 6 (rough_skin, S_aureus)"
+P02_RAW_25,P02,7,40.0,30.0,4.0,E_coli,muscle,0.33,0,"Table 5 p.12 clean L9 run 7 (muscle, E_coli)"
+P02_RAW_26,P02,7,40.0,30.0,4.0,S_aureus,muscle,0.21,0,"Table 5 p.12 clean L9 run 7 (muscle, S_aureus)"
+P02_RAW_27,P02,7,40.0,30.0,4.0,E_coli,rough_skin,0.51,0,"Table 5 p.12 clean L9 run 7 (rough_skin, E_coli)"
+P02_RAW_28,P02,7,40.0,30.0,4.0,S_aureus,rough_skin,0.38,0,"Table 5 p.12 clean L9 run 7 (rough_skin, S_aureus)"
+P02_RAW_29,P02,8,40.0,45.0,2.0,E_coli,muscle,0.16,0,"Table 5 p.12 clean L9 run 8 (muscle, E_coli)"
+P02_RAW_30,P02,8,40.0,45.0,2.0,S_aureus,muscle,0.15,0,"Table 5 p.12 clean L9 run 8 (muscle, S_aureus)"
+P02_RAW_31,P02,8,40.0,45.0,2.0,E_coli,rough_skin,0.27,0,"Table 5 p.12 clean L9 run 8 (rough_skin, E_coli)"
+P02_RAW_32,P02,8,40.0,45.0,2.0,S_aureus,rough_skin,0.19,0,"Table 5 p.12 clean L9 run 8 (rough_skin, S_aureus)"
+P02_RAW_33,P02,9,40.0,60.0,3.0,E_coli,muscle,0.3,0,"Table 5 p.12 clean L9 run 9 (muscle, E_coli)"
+P02_RAW_34,P02,9,40.0,60.0,3.0,S_aureus,muscle,0.22,0,"Table 5 p.12 clean L9 run 9 (muscle, S_aureus)"
+P02_RAW_35,P02,9,40.0,60.0,3.0,E_coli,rough_skin,0.49,0,"Table 5 p.12 clean L9 run 9 (rough_skin, E_coli)"
+P02_RAW_36,P02,9,40.0,60.0,3.0,S_aureus,rough_skin,0.35,0,"Table 5 p.12 clean L9 run 9 (rough_skin, S_aureus)"
+P02_RAW_37,P02,1,4.0,30.0,1.0,E_coli,smooth_skin_dup,0.07,1,Table 5 p.12 publisher printing error: PAW & PAW-US columns identically duplicated for Smooth skin L4 run 1
+P02_RAW_38,P02,1,4.0,30.0,1.0,S_aureus,smooth_skin_dup,0.05,1,Table 5 p.12 publisher printing error: PAW & PAW-US columns identically duplicated for Smooth skin L4 run 1
+P02_RAW_39,P02,2,4.0,60.0,1.0,E_coli,smooth_skin_dup,0.09,1,Table 5 p.12 publisher printing error: PAW & PAW-US columns identically duplicated for Smooth skin L4 run 2
+P02_RAW_40,P02,2,4.0,60.0,1.0,S_aureus,smooth_skin_dup,0.04,1,Table 5 p.12 publisher printing error: PAW & PAW-US columns identically duplicated for Smooth skin L4 run 2
+P02_RAW_41,P02,3,40.0,30.0,1.0,E_coli,smooth_skin_dup,0.32,1,Table 5 p.12 publisher printing error: PAW & PAW-US columns identically duplicated for Smooth skin L4 run 3
+P02_RAW_42,P02,3,40.0,30.0,1.0,S_aureus,smooth_skin_dup,0.07,1,Table 5 p.12 publisher printing error: PAW & PAW-US columns identically duplicated for Smooth skin L4 run 3
+P02_RAW_43,P02,4,40.0,60.0,1.0,E_coli,smooth_skin_dup,0.35,1,Table 5 p.12 publisher printing error: PAW & PAW-US columns identically duplicated for Smooth skin L4 run 4
+P02_RAW_44,P02,4,40.0,60.0,1.0,S_aureus,smooth_skin_dup,0.08,1,Table 5 p.12 publisher printing error: PAW & PAW-US columns identically duplicated for Smooth skin L4 run 4

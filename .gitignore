@@ -1,0 +1,44 @@
+# ==============================================================================
+# .gitignore — Dự án Phân tích Thống kê & Hồi quy Kiểm duyệt PAW (HUST 2026)
+# ==============================================================================
+
+# Python virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Temporary scratch / Office lock files
+test.xlsx
+test_link.xlsx
+test_*.xlsx
+~$*.docx
+~$*.xlsx
+~$*.pptx
+*.tmp
+*.bak
+
+# Root duplicates (canonical copies are tracked inside reports/ and reports/supplementary/)
+/Bao_Cao_Thong_Ke_PAW_HUST.pptx
+/Phan_tich_tai_lieu_tham_khao_PAW.xlsx
+
+# Secrets & local environment variables (never commit credentials/API keys)
+.env
+.env.*
+*.pem
+*.key
+
+# OS & IDE metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,5 @@
+row_id,study_id,wash_time_sec,contact_time_min,n_eggs_primary,n_eggs_conservative,mean_surviving_log10,sd_log10,mean_log10_vs_unwashed,log10_vs_water_60s,tukey_group
+P05_T30,P05,30,0.5,6,3,5.3,0.16,2.38,1.61,c
+P05_T60,P05,60,1.0,6,3,3.28,0.31,4.4,3.63,b
+P05_T90,P05,90,1.5,6,3,3.69,0.12,3.99,3.22,b
+P05_T120,P05,120,2.0,6,3,2.17,0.17,5.51,4.74,a
