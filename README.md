@@ -98,17 +98,21 @@ PPTK_PAW/
 ├── claims/                                    # Sổ đăng ký tuyên bố khoa học (C01..C18)
 │   ├── CLAIM_REGISTER.md
 │   └── claim_register.csv
-├── reports/                                   # Sản phẩm cuối kỳ, Slide HUST & Case Study
+├── reports/                                   # Sản phẩm cuối kỳ (IEEE/HUST), Slide, Poster & Case Study
+│   ├── Bao_Cao_IEEE_PAW_HUST.docx             # Báo cáo chính thức chuẩn hội nghị IEEE 2 cột (A4)
+│   ├── Bao_Cao_IEEE_PAW_HUST.pdf              # Bản xuất PDF 5 trang từ Microsoft Word
+│   ├── Suon_Bao_Cao_IEEE_PAW_HUST.docx        # Sườn dàn ý báo cáo chuẩn IEEE 2 cột
 │   ├── Bao_Cao_Cuoi_Ky_PAW_HUST.docx
 │   ├── Bao_Cao_Cuoi_Ky_PAW_HUST.md
 │   ├── Bao_Cao_Thong_Ke_PAW_HUST.pptx
 │   ├── CASE_STUDY_PAW_CENSORED_BIOSTATISTICS.md
-│   ├── figures/                               # 5 đồ thị khoa học 300 DPI (fig01..fig05)
+│   ├── Poster_PAW_HUST_*.png                  # Các phiên bản Poster học thuật HUST
+│   ├── figures/                               # 5 đồ thị 300 DPI + thư mục ieee_cropped/ (4 hình đơn cột)
 │   └── supplementary/                         # Bảng 11 tài liệu nền & Lịch trình 12 tuần
 ├── releases/                                  # Hồ sơ phát hành chính thức v1.0.0
 │   ├── v1.0.0_RELEASE_NOTES.md
 │   └── SUBMISSION_CHECKLIST_VERIFIED.md
-└── scripts/                                   # Tiện ích tự động hóa Slide HUST & Excel
+└── scripts/                                   # Tiện ích tự động hóa Báo cáo IEEE, Slide HUST & Excel
 ```
 
 ---
