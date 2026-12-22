@@ -1,6 +1,6 @@
 # NHẬT KÝ PROMPT 03: TRỰC QUAN HÓA KHOA HỌC, SLIDE HUST & CHUẨN HÓA KHO LƯU TRỮ MỞ
 
-**Liên kết sản phẩm:** [`../reports/Bao_Cao_Cuoi_Ky_PAW_HUST.md`](../reports/Bao_Cao_Cuoi_Ky_PAW_HUST.md) | [`../reports/Bao_Cao_Thong_Ke_PAW_HUST.pptx`](../reports/Bao_Cao_Thong_Ke_PAW_HUST.pptx) | [`../scripts/generate_hust_paw_slides.py`](../scripts/generate_hust_paw_slides.py)
+**Liên kết sản phẩm:** [`../reports/final_report.md`](../reports/final_report.md) | [`../reports/slides/slides.pdf`](../reports/slides/slides.pdf) | [`../scripts/generate_hust_paw_slides.py`](../scripts/generate_hust_paw_slides.py)
 
 ---
 
@@ -55,14 +55,14 @@ Viết script Python bằng python-pptx và lxml (generate_hust_paw_slides.py) k
 
 - **Giai đoạn:** Đóng gói tái lập & Phát hành `v1.0.0` (Tuần 12)
 - **Công cụ:** Antigravity Multi-Agent Workflow + Python `.venv`
-- **Lý do sử dụng (`Justification`):** Đồng bộ hóa toàn bộ kho lưu trữ theo đúng kiến trúc 7 thư mục chuẩn của *Sổ tay Hướng dẫn Dự án Học phần* (`docs/`, `data/`, `notebooks/`, `prompts/`, `claims/`, `reports/`, `releases/` + `README.md`), đối chiếu tự động tên biến giữa Từ điển dữ liệu và Notebook, lập Sổ đăng ký tuyên bố khoa học (`claims/CLAIM_REGISTER.md`) và biên soạn Nghiên cứu tình huống giáo dục (`reports/CASE_STUDY_PAW_CENSORED_BIOSTATISTICS.md`).
+- **Lý do sử dụng (`Justification`):** Đồng bộ hóa toàn bộ kho lưu trữ theo đúng kiến trúc 7 thư mục chuẩn của *Sổ tay Hướng dẫn Dự án Học phần* (`docs/`, `data/`, `notebooks/`, `prompts/`, `claims/`, `reports/`, `releases/` + `README.md`), đối chiếu tự động tên biến giữa Từ điển dữ liệu và Notebook, lập Sổ đăng ký tuyên bố khoa học (`claims/CLAIM_REGISTER.md`) và biên soạn Nghiên cứu tình huống giáo dục (`reports/case_study/CASE_STUDY.md`).
 
 ### Nội dung Prompt (`Prompt Text`)
 ```text
 Hãy rà soát toàn bộ dự án PAW theo đúng Sổ tay Hướng dẫn Dự án Học phần (Mục 1 đến Mục 6):
 1. Đảm bảo 100% tên cột trong các tệp CSV tại data/ khớp chính xác với data/DATA_DICTIONARY.md, docs/02, docs/04, docs/05 và mã nguồn trong notebooks/01..03 (random_seed = 42).
 2. Xây dựng Sổ đăng ký tuyên bố khoa học tại claims/CLAIM_REGISTER.md (và claim_register.csv) theo nguyên tắc "Không có tuyên bố nào đứng một mình": liên kết mọi kết luận định lượng của báo cáo tới đúng notebook, tệp CSV, bảng/hình báo cáo, bài báo gốc [1]–[22] và chỉ số tin cậy (thống kê kiểm định, p-value, 95% CI, effect size).
-3. Biên soạn Case Study giáo dục hoàn chỉnh tại reports/CASE_STUDY_PAW_CENSORED_BIOSTATISTICS.md hướng dẫn sinh viên khóa sau cách phát hiện lặp giả và cài đặt hồi quy kiểm duyệt phải Gaussian Tobit MLE bằng Python.
+3. Biên soạn Case Study giáo dục hoàn chỉnh tại reports/case_study/CASE_STUDY.md hướng dẫn sinh viên khóa sau cách phát hiện lặp giả và cài đặt hồi quy kiểm duyệt phải Gaussian Tobit MLE bằng Python.
 ```
 
 ### Tóm tắt đầu ra của AI (`AI Output Summary`)
@@ -71,4 +71,4 @@ Hãy rà soát toàn bộ dự án PAW theo đúng Sổ tay Hướng dẫn Dự 
 ### Nhật ký Con người Kiểm chứng & Hiệu đính (`Human Verification`)
 - Chạy script kiểm증 độc lập trên môi trường ảo `.venv` để xác nhận:
   1. Toàn bộ 3 notebook chạy mượt từ đầu đến cuối không lỗi (`Exit Code 0`) với `random_seed = 42` và tái tạo khớp 100% mọi con số trong Báo cáo & Slide.
-  2. Mọi đường dẫn tệp trong `README.md` và `claims/CLAIM_REGISTER.md` đều tồn tại thực tế; tên sinh viên và giảng viên hướng dẫn đã được điền đầy đủ trong bản báo cáo cuối kỳ `reports/Bao_Cao_Cuoi_Ky_PAW_HUST.docx`.
+  2. Mọi đường dẫn tệp trong `README.md` và `claims/CLAIM_REGISTER.md` đều tồn tại thực tế; tên sinh viên và giảng viên hướng dẫn đã được điền đầy đủ trong bản báo cáo cuối kỳ `reports/Bao_Cao_IEEE_PAW_HUST.docx`.

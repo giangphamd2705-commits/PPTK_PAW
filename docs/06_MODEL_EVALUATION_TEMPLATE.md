@@ -3,7 +3,7 @@
 **Đề tài:** Đánh giá Định lượng Các Yếu tố Lý hóa và Vận hành Quyết định Hiệu quả Bất hoạt Vi sinh vật của Nước Hoạt hóa Plasma (PAW): Phân tích Thứ cấp và Hồi quy Kiểm duyệt từ 22 Nghiên cứu Thực nghiệm Độc lập  
 **Học phần:** Phương pháp Thống kê và Nền tảng Khoa học Dữ liệu Y sinh (*Biomedical Statistics and Data Science Foundations*) — Đại học Bách khoa Hà Nội (HUST, 2026)  
 **Giảng viên hướng dẫn:** TS. Trần Anh Vũ  
-**Nhóm sinh viên thực hiện:** Phạm Trường Giang (MSSV: `202414495`) • Nguyễn Tiến Lộc (MSSV: `202414537`)
+**Nhóm sinh viên thực hiện:** Thành viên TV1 • Thành viên TV2
 
 ---
 

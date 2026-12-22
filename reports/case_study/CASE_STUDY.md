@@ -3,7 +3,7 @@
 
 **Học phần:** Phương pháp Thống kê và Nền tảng Khoa học Dữ liệu Y sinh (*Biomedical Statistics and Data Science Foundations*)  
 **Đơn vị:** Đại học Bách khoa Hà Nội (HUST) — Năm học 2026  
-**Biên soạn:** Phạm Trường Giang (`202414495`) & Nguyễn Tiến Lộc (`202414537`)  
+**Biên soạn:** Thành viên TV1 & Thành viên TV2  
 **Giảng viên hướng dẫn:** TS. Trần Anh Vũ  
 **Đối tượng sử dụng:** Sinh viên đại học / sau đại học ngành Kỹ thuật Y sinh, Khoa học Dữ liệu Y sinh, Vi sinh Thực phẩm và Y tế Công cộng (Tuân thủ Mục 4.3 — *Sổ tay Hướng dẫn Dự án Học phần*)
 

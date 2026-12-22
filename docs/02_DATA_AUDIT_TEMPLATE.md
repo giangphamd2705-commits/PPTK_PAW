@@ -4,8 +4,8 @@
 **Học phần:** Phương pháp Thống kê và Nền tảng Khoa học Dữ liệu Y sinh (*Biomedical Statistics and Data Science Foundations*) — Đại học Bách khoa Hà Nội (2026)  
 **Giảng viên hướng dẫn:** TS. Trần Anh Vũ  
 **Nhóm sinh viên thực hiện:**  
-- Phạm Trường Giang — MSSV: `202414495`  
-- Nguyễn Tiến Lộc — MSSV: `202414537`  
+- Thành viên TV1  
+- Thành viên TV2  
 
 **Phiên bản tài liệu:** `v1.0.0` (Đồng bộ 100% tên tệp, cấu trúc `(N, p)` và tên cột với [`data/DATA_DICTIONARY.md`](../data/DATA_DICTIONARY.md) và [`data/data_dictionary.csv`](../data/data_dictionary.csv))
 
@@ -19,10 +19,10 @@ Toàn bộ dữ liệu nghiên cứu được tổ chức chặt chẽ thành ha
 
 | STT | Đường dẫn tệp trong kho | Định dạng & Mã hóa | Dung lượng | Tầng lưu trữ | Số bản ghi (`N`) | Số biến (`p`) | Đơn vị quan sát & Vai trò phân tích |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| 1 | `data/raw/paw_openalex_screening_40.csv` | CSV (`UTF-8`) | `11,04 KB` | Raw / Audit | `40` | `9` | Nhật ký sàng lọc toàn văn 40 công bố OpenAlex OA (2016–2026): `22 KEEP_QUANTITATIVE`, `3 KEEP_BACKGROUND`, `15 DROP`. |
-| 2 | `data/raw/paw_supplementary_agronomy_11.csv` | CSV (`UTF-8`) | `23,45 KB` | Raw / Ref | `11` | `10` | Chuẩn hóa 11 tài liệu tham khảo bổ trợ PAW nông sinh học & hóa lý RONS từ `reports/supplementary/Phan_tich_tai_lieu_tham_khao_PAW.xlsx`. |
-| 3 | `data/raw/p02_l9_raw_44cells.csv` | CSV (`UTF-8`) | `5,20 KB` | Raw / Audit | `44` | `11` | Bảng 5 gốc của `P02` (Royintarat et al., 2020) gồm 36 ô sạch + **8 ô `smooth_skin_dup` lỗi nhân bản in ấn** trước khi loại trừ. |
-| 4 | `data/raw/p08_raw_conditions.csv` | CSV (`UTF-8`) | `0,53 KB` | Raw / Audit | `6` | `10` | Dữ liệu vi khuẩn $1\text{ slm}$ gốc của `P08` (Rotondo et al., 2025) gồm 5 dòng `PAW_pure` + **1 dòng `Simulated_H2O2_control` ($0,16\ \log_{10}$)** cần loại bỏ. |
+| 1 | `data/processed/paw_openalex_screening_40.csv` | CSV (`UTF-8`) | `11,04 KB` | Raw / Audit | `40` | `9` | Nhật ký sàng lọc toàn văn 40 công bố OpenAlex OA (2016–2026): `22 KEEP_QUANTITATIVE`, `3 KEEP_BACKGROUND`, `15 DROP`. |
+| 2 | `data/processed/paw_supplementary_agronomy_11.csv` | CSV (`UTF-8`) | `23,45 KB` | Raw / Ref | `11` | `10` | Chuẩn hóa 11 tài liệu tham khảo bổ trợ PAW nông sinh học & hóa lý RONS từ `reports/supplementary/Phan_tich_tai_lieu_tham_khao_PAW.xlsx`. |
+| 3 | `data/processed/p02_l9_raw_44cells.csv` | CSV (`UTF-8`) | `5,20 KB` | Raw / Audit | `44` | `11` | Bảng 5 gốc của `P02` (Royintarat et al., 2020) gồm 36 ô sạch + **8 ô `smooth_skin_dup` lỗi nhân bản in ấn** trước khi loại trừ. |
+| 4 | `data/processed/p08_raw_conditions.csv` | CSV (`UTF-8`) | `0,53 KB` | Raw / Audit | `6` | `10` | Dữ liệu vi khuẩn $1\text{ slm}$ gốc của `P08` (Rotondo et al., 2025) gồm 5 dòng `PAW_pure` + **1 dòng `Simulated_H2O2_control` ($0,16\ \log_{10}$)** cần loại bỏ. |
 | 5 | `data/processed/paw_study_level.csv` | CSV (`UTF-8`) | `6,52 KB` | **Tầng 1 (Chính)** | `22` | `27` | Dữ liệu cấp nghiên cứu độc lập (**1 đại diện chuẩn/bài chống lặp giả**): cân bằng `11` vs `11`; $N=20$ không chặn LOD; $N=16$ Tobit MLE; $N=14$ OLS; cờ cho 5 kịch bản độ nhạy. |
 | 6 | `data/processed/paw_master_dataset.csv` | CSV (`UTF-8`) | `31,28 KB` | **Tầng 1–2 (Tổng hợp)** | `120` | `32` | Toàn bộ 120 dòng điều kiện PAW đơn thuần từ 22 nghiên cứu, kèm truy xuất `trace_y_source` (`120/120`), `trace_x_source` (`118/120`), trạng thái `ND` và cờ thăm dò `N=117`, `N=68`, `N=72`. |
 | 7 | `data/processed/p02_l9_clean_36cells.csv` | CSV (`UTF-8`) | `2,25 KB` | Tầng 2 (`P02`) | `36` | `13` | 36 ô sạch thiết kế trực giao Taguchi $L_9$ trên thịt gà ($18$ khối ghép cặp `block_id`, $18$ cặp `tissue_pair_block`, OLS 5 biến $\text{VIF}=1,000, R^2=0,908$). |
@@ -98,10 +98,10 @@ Bảng dữ liệu tổng hợp `data/processed/paw_master_dataset.csv` chứa *
 ### 4.3. Nhật ký Làm sạch Dữ liệu Nhiễu, Lỗi Chế bản & Kiểm toán Điểm Ngoại lai (Data Cleaning & Outlier Audit Log)
 
 1. **Loại bỏ 8 ô lỗi nhân bản cột in ấn trong `P02` (Royintarat et al., 2020 [2]):**
-   - *Phát hiện:* Kiểm toán thủ công Bảng 5 (tr. 12 PDF gốc) phát hiện 8 ô thuộc cột da gà trơn (`smooth_skin_dup` trong `data/raw/p02_l9_raw_44cells.csv`) bị nhà xuất bản in lặp giá trị từ cột kế bên.
+   - *Phát hiện:* Kiểm toán thủ công Bảng 5 (tr. 12 PDF gốc) phát hiện 8 ô thuộc cột da gà trơn (`smooth_skin_dup` trong `data/processed/p02_l9_raw_44cells.csv`) bị nhà xuất bản in lặp giá trị từ cột kế bên.
    - *Xử lý:* Gắn cờ `is_printing_duplicate_drop = 1`, loại hoàn toàn 8 ô lỗi, giữ chính xác **36 ô sạch** (`data/processed/p02_l9_clean_36cells.csv`: `muscle` + `rough_skin`, 18 khối $L_9$), khôi phục tính trực giao tuyệt đối ($\text{VIF} = 1,000$).
 2. **Loại bỏ dòng dung dịch $\text{H}_2\text{O}_2$ hóa học mô phỏng & khôi phục thời gian tiếp xúc trong `P08` (Rotondo et al., 2025 [6]):**
-   - *Phát hiện:* Tập thô `data/raw/p08_raw_conditions.csv` (6 dòng) có 1 dòng đối chứng hóa chất $\text{H}_2\text{O}_2$ pha thủ công (`Simulated_H2O2_control`, giảm $0,16\ \log_{10}$), không phải PAW tạo bởi plasma; đồng thời thời gian ủ $20\text{ phút}$ chỉ ghi trong văn bản tr. 16 mà không ghi trong bảng.
+   - *Phát hiện:* Tập thô `data/processed/p08_raw_conditions.csv` (6 dòng) có 1 dòng đối chứng hóa chất $\text{H}_2\text{O}_2$ pha thủ công (`Simulated_H2O2_control`, giảm $0,16\ \log_{10}$), không phải PAW tạo bởi plasma; đồng thời thời gian ủ $20\text{ phút}$ chỉ ghi trong văn bản tr. 16 mà không ghi trong bảng.
    - *Xử lý:* Gắn cờ `is_simulated_h2o2_drop = 1` loại bỏ dòng mô phỏng, giữ 5 dòng `PAW_pure` và ghi nhận chính xác `contact_time_min = 20.0`, mở khóa `P08` tham gia mô hình Tobit đa biến $N = 16$.
 3. **Kiểm toán ghép cặp thông số `pH`, đối chứng nền và thang kit đo quang (`P05`, `P10`, `P21`, `P28`):**
    - `P05`: Giá trị $\text{pH } 3,13$ của thí nghiệm vỏ trứng Bảng 2 được tác giả suy chiếu từ cấu hình chuẩn $60\text{ W} - 20\text{ phút}$ ở Bảng 1 $\rightarrow$ gắn cờ `ph_transferred_flag = 1` (`ph_scope = transferred_from_Table1_60W_20min`) và chạy kịch bản độ nhạy loại `P05` (Tobit $N = 15$: $\beta_{\text{rắn}} = -1,949$, $p = 0,0081$) cùng tách tập thăm dò `in_exploratory_ph_68`.

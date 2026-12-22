@@ -2,7 +2,7 @@
 
 **Cơ sở đối chiếu:** Mục 6 — *Sổ tay Hướng dẫn Dự án Học phần* (`docs/00_SO_TAY_HUONG_DAN_DU_AN.md`)  
 **Dự án:** Phân tích thứ cấp & Hồi quy kiểm duyệt hiệu quả khử khuẩn của nước hoạt hóa plasma (PAW) ($N = 22$ nghiên cứu độc lập)  
-**Nhóm thực hiện:** Phạm Trường Giang (`202414495`) & Nguyễn Tiến Lộc (`202414537`) | **GVHD:** TS. Trần Anh Vũ (HUST 2026)
+**Nhóm thực hiện:** Thành viên TV1 & Thành viên TV2 | **GVHD:** TS. Trần Anh Vũ (HUST 2026)
 
 ---
 

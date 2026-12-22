@@ -37,6 +37,13 @@ test_*.xlsx
 *.pem
 *.key
 
+# Local full-name print & Google Drive copies (must NOT be pushed to GitHub)
+/local_drive_and_print/
+/export/
+.pytest_cache/
+data/raw/*
+!data/raw/.gitkeep
+
 # OS & IDE metadata
 .DS_Store
 Thumbs.db

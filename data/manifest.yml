@@ -1,0 +1,67 @@
+datasets:
+- file: data/processed/p02_l9_raw_44cells.csv
+  source: Tổng hợp và kiểm toán thủ công từ 22 công bố thực nghiệm Open Access trên
+    OpenAlex (2016–2026), kèm DOI xác thực.
+  license: CC BY 4.0 / Open Access
+  redistributable: true
+  synthetic: false
+- file: data/processed/p08_raw_conditions.csv
+  source: Tổng hợp và kiểm toán thủ công từ 22 công bố thực nghiệm Open Access trên
+    OpenAlex (2016–2026), kèm DOI xác thực.
+  license: CC BY 4.0 / Open Access
+  redistributable: true
+  synthetic: false
+- file: data/processed/paw_openalex_screening_40.csv
+  source: Tổng hợp và kiểm toán thủ công từ 22 công bố thực nghiệm Open Access trên
+    OpenAlex (2016–2026), kèm DOI xác thực.
+  license: CC BY 4.0 / Open Access
+  redistributable: true
+  synthetic: false
+- file: data/processed/paw_supplementary_agronomy_11.csv
+  source: Tổng hợp và kiểm toán thủ công từ 22 công bố thực nghiệm Open Access trên
+    OpenAlex (2016–2026), kèm DOI xác thực.
+  license: CC BY 4.0 / Open Access
+  redistributable: true
+  synthetic: false
+- file: data/processed/p02_l9_clean_36cells.csv
+  source: Tổng hợp và kiểm toán thủ công từ 22 công bố thực nghiệm Open Access trên
+    OpenAlex (2016–2026), kèm DOI xác thực.
+  license: CC BY 4.0 / Open Access
+  redistributable: true
+  synthetic: false
+- file: data/processed/p05_insitu_shell_eggs_4times.csv
+  source: Tổng hợp và kiểm toán thủ công từ 22 công bố thực nghiệm Open Access trên
+    OpenAlex (2016–2026), kèm DOI xác thực.
+  license: CC BY 4.0 / Open Access
+  redistributable: true
+  synthetic: false
+- file: data/processed/p05_suspension_storage_8rows.csv
+  source: Tổng hợp và kiểm toán thủ công từ 22 công bố thực nghiệm Open Access trên
+    OpenAlex (2016–2026), kèm DOI xác thực.
+  license: CC BY 4.0 / Open Access
+  redistributable: true
+  synthetic: false
+- file: data/processed/p10_2jet_physicochem_15rows.csv
+  source: Tổng hợp và kiểm toán thủ công từ 22 công bố thực nghiệm Open Access trên
+    OpenAlex (2016–2026), kèm DOI xác thực.
+  license: CC BY 4.0 / Open Access
+  redistributable: true
+  synthetic: false
+- file: data/processed/p10_factorial_24cells.csv
+  source: Tổng hợp và kiểm toán thủ công từ 22 công bố thực nghiệm Open Access trên
+    OpenAlex (2016–2026), kèm DOI xác thực.
+  license: CC BY 4.0 / Open Access
+  redistributable: true
+  synthetic: false
+- file: data/processed/paw_master_dataset.csv
+  source: Tổng hợp và kiểm toán thủ công từ 22 công bố thực nghiệm Open Access trên
+    OpenAlex (2016–2026), kèm DOI xác thực.
+  license: CC BY 4.0 / Open Access
+  redistributable: true
+  synthetic: false
+- file: data/processed/paw_study_level.csv
+  source: Tổng hợp và kiểm toán thủ công từ 22 công bố thực nghiệm Open Access trên
+    OpenAlex (2016–2026), kèm DOI xác thực.
+  license: CC BY 4.0 / Open Access
+  redistributable: true
+  synthetic: false

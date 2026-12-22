@@ -1,0 +1,11 @@
+# Thông tin dự án. Không ghi họ tên, mã số sinh viên hay email ở đây.
+title: "Hiệu quả khử khuẩn của nước hoạt hóa plasma trên thực phẩm rắn và môi trường lỏng: Phân tích thống kê thứ cấp 22 nghiên cứu thực nghiệm"
+milestone: M4
+members:
+  - id: TV1
+    github: "giangphamd2705-commits"
+  - id: TV2
+    github: ""
+chapters: [3, 4, 5, 6]
+data_type: "open"
+sharing: private

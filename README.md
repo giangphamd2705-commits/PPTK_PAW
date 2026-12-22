@@ -8,8 +8,8 @@
 **Học phần:** Phương pháp Thống kê và Nền tảng Khoa học Dữ liệu Y sinh (*Biomedical Statistics and Data Science Foundations*)  
 **Đơn vị:** Đại học Bách khoa Hà Nội (HUST) — Năm học 2026  
 **Nhóm sinh viên thực hiện:**
-- **Phạm Trường Giang** — MSSV: `202414495`
-- **Nguyễn Tiến Lộc** — MSSV: `202414537`
+- **TV1** — MSSV: `TV1`
+- **TV2** — MSSV: `TV2`
 
 **Giảng viên hướng dẫn:** TS. Trần Anh Vũ
 
@@ -39,9 +39,8 @@ Dự án này xây dựng một **hệ điều hành nghiên cứu khoa học m�
   - Cân bằng tự nhiên **11 Huyền phù lỏng / Rửa tại chỗ** (9 huyền phù — trong đó 2 bài chạm trần LOD là `P15` $\ge 4,0$ và `P21` $> 6,0$ — cùng 2 bài vỏ trứng *in-situ* `P05`, `P10`) vs **11 Thực phẩm rắn tạo sẵn** (3 mô động vật giàu đạm, 6 nông sản hệ vi sinh tự nhiên, 2 nông sản trơn gây nhiễm nhân tạo).
   - Các biến chính: `log10_reduction` ($\log_{10}\ \text{CFU}$), `censored_right` / `event_observed`, `achieved_3log`, `matrix_group`, `is_solid_offsite`, `stratum`, `pH`, `contact_time_min`, `control_type`, cùng các biến hóa lý nội bài (`orp_mv`, `h2o2_mg_l`, `o3_mg_l`, `no2_mg_l`, `no3_mg_l`, `num_jets`, `water_volume_ml`).
 - **Danh mục tệp dữ liệu chuẩn hóa (`data/`):**
-  - *Dữ liệu thô kiểm toán (`data/raw/`):* `paw_openalex_screening_40.csv` ($40 \times 9$), `paw_supplementary_agronomy_11.csv` ($11 \times 10$), `p02_l9_raw_44cells.csv` ($44 \times 11$), `p08_raw_conditions.csv` ($6 \times 10$).
-  - *Dữ liệu đã làm sạch (`data/processed/`):* `paw_study_level.csv` ($22 \times 27$), `paw_master_dataset.csv` ($120 \times 32$), `p02_l9_clean_36cells.csv` ($36 \times 13$), `p05_insitu_shell_eggs_4times.csv` ($4 \times 11$), `p05_suspension_storage_8rows.csv` ($8 \times 8$), `p10_factorial_24cells.csv` ($24 \times 9$), `p10_2jet_physicochem_15rows.csv` ($15 \times 14$).
-  - *Từ điển dữ liệu (khớp 100% tên cột):* [`data/DATA_DICTIONARY.md`](data/DATA_DICTIONARY.md) & [`data/data_dictionary.csv`](data/data_dictionary.csv).
+  - *Dữ liệu đã làm sạch & bảng kiểm toán (`data/processed/`, khai báo đầy đủ trong `data/manifest.yml`):* `paw_study_level.csv` ($22 \times 27$), `paw_master_dataset.csv` ($120 \times 32$), `p02_l9_clean_36cells.csv` ($36 \times 13$), `p05_insitu_shell_eggs_4times.csv` ($4 \times 11$), `p05_suspension_storage_8rows.csv` ($8 \times 8$), `p10_factorial_24cells.csv` ($24 \times 9$), `p10_2jet_physicochem_15rows.csv` ($15 \times 14$), cùng 4 bảng kiểm toán sàng lọc (`paw_openalex_screening_40.csv`, `paw_supplementary_agronomy_11.csv`, `p02_l9_raw_44cells.csv`, `p08_raw_conditions.csv`).
+  - *Từ điển dữ liệu (khớp 100% tên cột):* [`data/DATA_DICTIONARY.md`](data/DATA_DICTIONARY.md) & [`data/data_dictionary.csv`](data/data_dictionary.csv) (11 tệp, 154 cột).
 - **Cấp phép & An toàn thông tin (Licensing & Privacy):**
   - 100% bài báo nguồn là ấn phẩm **Open Access** (chủ yếu giấy phép **CC-BY 4.0** của Nature Portfolio, MDPI, Frontiers, Springer Open); mọi trích dẫn DOI đều được kiểm chứng thủ công 100%.
   - Toàn bộ dữ liệu là kết quả thực nghiệm vi sinh *in vitro* / trên thực phẩm, **không chứa bất kỳ dữ liệu bệnh nhân hay thông tin định danh cá nhân (Zero PII/PHI)**.
@@ -68,47 +67,29 @@ flowchart LR
 ```text
 PPTK_PAW/
 ├── README.md                                  # Tài liệu tổng quan 5 mục chuẩn (tệp này)
-├── requirements.txt                           # Danh sách thư viện Python cố định phiên bản
-├── .gitignore                                 # Quy tắc loại trừ .venv, cache, scratch files
-├── docs/                                      # Sổ tay + 8 biểu mẫu thiết kế + Khai báo AI
-│   ├── 00_SO_TAY_HUONG_DAN_DU_AN.md
-│   ├── 01_CLINICAL_QUESTION_TEMPLATE.md
-│   ├── 02_DATA_AUDIT_TEMPLATE.md
-│   ├── 03_LITERATURE_REVIEW_TEMPLATE.md
-│   ├── 04_REPRODUCIBILITY_PLAN_TEMPLATE.md
-│   ├── 05_STATISTICAL_ANALYSIS_PLAN.md
-│   ├── 06_MODEL_EVALUATION_TEMPLATE.md
-│   ├── 07_ETHICAL_REVIEW_TEMPLATE.md
-│   ├── 08_PROJECT_REFLECTION_TEMPLATE.md
-│   └── AI_USAGE_DECLARATION.md
-├── data/                                      # Dữ liệu thô, dữ liệu sạch & Từ điển dữ liệu
-│   ├── DATA_DICTIONARY.md
-│   ├── data_dictionary.csv
-│   ├── raw/                                   # 4 tệp CSV kiểm toán nguồn gốc
-│   └── processed/                             # 7 tệp CSV sạch đầu vào cho notebooks
+├── project.yml                                # Siêu dữ liệu mốc M4 & mã thành viên TV1/TV2
+├── run.py                                     # Lệnh thống nhất: setup, check M4, test, report, analysis
+├── requirements.txt                           # Danh sách thư viện Python tái lập
+├── .gitignore                                 # Quy tắc loại trừ .venv, export/, data/raw/*, secrets
+├── .github/PULL_REQUEST_TEMPLATE.md           # Mẫu kiểm tra Pull Request chuẩn học phần
+├── docs/                                      # Biểu mẫu 01–08, CONTRIBUTIONS, RUBRIC, SUBMISSION_CHECKLIST, AI_USAGE_DECLARATION
+├── data/                                      # data_dictionary.csv, manifest.yml, processed/ (11 CSV), raw/.gitkeep
 ├── notebooks/                                 # 3 Jupyter Notebook thực thi tuần tự (seed=42)
-│   ├── 01_cleaning_and_audit.ipynb
-│   ├── 02_eda_and_descriptive.ipynb
-│   └── 03_inference_and_tobit.ipynb
-├── prompts/                                   # Lịch sử Prompt AI & Nhật ký kiểm chứng
-│   ├── README.md
-│   ├── 01_literature_screening_prompts.md
-│   ├── 02_data_audit_and_tobit_prompts.md
-│   └── 03_visualization_and_reporting_prompts.md
-├── claims/                                    # Sổ đăng ký tuyên bố khoa học (C01..C18)
-│   ├── CLAIM_REGISTER.md
-│   └── claim_register.csv
-├── reports/                                   # Sản phẩm cuối kỳ, Slide HUST & Case Study
-│   ├── Bao_Cao_Cuoi_Ky_PAW_HUST.docx
-│   ├── Bao_Cao_Cuoi_Ky_PAW_HUST.md
-│   ├── Bao_Cao_Thong_Ke_PAW_HUST.pptx
-│   ├── CASE_STUDY_PAW_CENSORED_BIOSTATISTICS.md
-│   ├── figures/                               # 5 đồ thị khoa học 300 DPI (fig01..fig05)
+├── prompts/                                   # PROMPT_LOG.md & 3 tệp nhật ký kiểm chứng
+├── claims/                                    # claim_register.csv (18 tuyên bố TV1/TV2) & CLAIM_REGISTER.md
+├── reports/
+│   ├── final_report.md                        # Báo cáo cuối (< 3.000 từ, đủ 6 mục, KTC 95% + cỡ hiệu ứng + 22 DOI)
+│   ├── Bao_Cao_IEEE_PAW_HUST.docx             # Báo cáo dàn trang chuẩn hội nghị IEEE hai cột (A4, ẩn danh)
+│   ├── Bao_Cao_IEEE_PAW_HUST.pdf              # Bản PDF 5 trang xuất từ Microsoft Word (ẩn danh)
+│   ├── slides/slides.pdf                      # Slide thuyết trình (12 slide nội dung, < 5 MB)
+│   ├── poster/poster.pdf                      # Poster khổ A1 dọc 594 x 841 mm (< 5 MB)
+│   ├── progress/                              # Nhật ký tiến độ M1.md–M4.md & STATUS.md
+│   ├── case_study/                            # CASE_STUDY.md, metadata.yml, CONSENT.md
+│   ├── figures/                               # 5 đồ thị 300 DPI + thư mục ieee_cropped/ (4 hình đơn cột)
 │   └── supplementary/                         # Bảng 11 tài liệu nền & Lịch trình 12 tuần
-├── releases/                                  # Hồ sơ phát hành chính thức v1.0.0
-│   ├── v1.0.0_RELEASE_NOTES.md
-│   └── SUBMISSION_CHECKLIST_VERIFIED.md
-└── scripts/                                   # Tiện ích tự động hóa Slide HUST & Excel
+├── releases/                                  # Hồ sơ phát hành v1.0.0 & bảng kiểm xác minh
+├── scripts/                                   # check_project.py, run_pipeline.py, xuất báo cáo IEEE & Excel
+└── tests/                                     # Bộ kiểm thử pytest tự động (27 test)
 ```
 
 ---

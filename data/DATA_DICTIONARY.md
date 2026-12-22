@@ -1,7 +1,7 @@
 # TỪ ĐIỂN DỮ LIỆU CHUẨN (PAW DATA DICTIONARY)
 
 **Đề tài:** Đánh giá Định lượng Các Yếu tố Lý hóa và Vận hành Quyết định Hiệu quả Bất hoạt Vi sinh vật của Nước Hoạt hóa Plasma (PAW): Phân tích Thứ cấp và Hồi quy Kiểm duyệt từ 22 Nghiên cứu Độc lập  
-**Nhóm thực hiện:** Phạm Trường Giang (`202414495`) & Nguyễn Tiến Lộc (`202414537`) | **GVHD:** TS. Trần Anh Vũ — Đại học Bách khoa Hà Nội (2026)  
+**Nhóm thực hiện:** Thành viên TV1 & Thành viên TV2 | **GVHD:** TS. Trần Anh Vũ — Đại học Bách khoa Hà Nội (2026)  
 **Đồng bộ máy học & kiểm chứng tự động:** Khớp 100% tên cột với toàn bộ 11 tệp CSV trong `data/raw/` và `data/processed/`, tệp [`data/data_dictionary.csv`](data_dictionary.csv), các biểu mẫu `docs/02`, `docs/04`, `docs/05` và chuỗi 3 notebook `notebooks/01`–`03` (`random_seed = 42`).
 
 ---
@@ -10,10 +10,10 @@
 
 | Tệp dữ liệu | Tầng | Số dòng (`N`) | Số cột (`p`) | Mục đích & Vai trò phân tích |
 | :--- | :---: | :---: | :---: | :--- |
-| `data/raw/paw_openalex_screening_40.csv` | Raw / Audit | 40 | 9 | Nhật ký sàng lọc 40 công bố OpenAlex OA (2016–2026) → 22 định lượng, 3 nền, 15 loại trừ |
-| `data/raw/paw_supplementary_agronomy_11.csv` | Raw / Ref | 11 | 10 | Chuẩn hóa bảng tổng hợp 11 tài liệu tham khảo PAW nông sinh học & hóa lý RONS ban đầu |
-| `data/raw/p02_l9_raw_44cells.csv` | Raw / Audit | 44 | 11 | Bảng 5 gốc của P02 (Royintarat 2020) gồm 8 ô da trơn lỗi nhân bản in ấn trước khi lọc sạch |
-| `data/raw/p08_raw_conditions.csv` | Raw / Audit | 6 | 10 | Dữ liệu vi khuẩn thô của P08 (Rotondo 2025) gồm 1 dòng H2O2 mô phỏng cần loại trừ |
+| `data/processed/paw_openalex_screening_40.csv` | Raw / Audit | 40 | 9 | Nhật ký sàng lọc 40 công bố OpenAlex OA (2016–2026) → 22 định lượng, 3 nền, 15 loại trừ |
+| `data/processed/paw_supplementary_agronomy_11.csv` | Raw / Ref | 11 | 10 | Chuẩn hóa bảng tổng hợp 11 tài liệu tham khảo PAW nông sinh học & hóa lý RONS ban đầu |
+| `data/processed/p02_l9_raw_44cells.csv` | Raw / Audit | 44 | 11 | Bảng 5 gốc của P02 (Royintarat 2020) gồm 8 ô da trơn lỗi nhân bản in ấn trước khi lọc sạch |
+| `data/processed/p08_raw_conditions.csv` | Raw / Audit | 6 | 10 | Dữ liệu vi khuẩn thô của P08 (Rotondo 2025) gồm 1 dòng H2O2 mô phỏng cần loại trừ |
 | `data/processed/paw_study_level.csv` | Tier 1 (Primary) | 22 | 27 | Dữ liệu cấp nghiên cứu độc lập (1 đại diện chuẩn/bài chống lặp giả; N=20 không chặn, N=22 LOD, N=16 Tobit, N=14 OLS, 5 kịch bản độ nhạy) |
 | `data/processed/paw_master_dataset.csv` | Tier 1–2 (Master) | 120 | 32 | Toàn bộ 120 dòng điều kiện PAW đơn thuần từ 22 nghiên cứu kèm truy xuất Y/X, trạng thái ND và cờ thăm dò N=117, N=68/72 |
 | `data/processed/p02_l9_clean_36cells.csv` | Tier 2 (P02) | 36 | 13 | 36 ô sạch thiết kế trực giao Taguchi L9 (18 khối ghép cặp, OLS 5 biến VIF=1.000, R²=0.908) |
@@ -27,7 +27,7 @@
 
 ## 2. Chi tiết Từ điển Biến số theo Từng Tệp Dữ liệu
 
-### 2.1. `data/raw/paw_openalex_screening_40.csv` (9 cột)
+### 2.1. `data/processed/paw_openalex_screening_40.csv` (9 cột)
 
 | Tên biến (`column_name`) | Mô tả ý nghĩa y sinh / thống kê | Kiểu dữ liệu | Đơn vị đo lường | Khoảng giá trị hợp lệ |
 | :--- | :--- | :---: | :---: | :--- |
@@ -41,7 +41,7 @@
 | `screening_decision` | Kết quả sàng lọc toàn văn 2 vòng (22 KEEP_QUANTITATIVE, 3 KEEP_BACKGROUND, 15 DROP) | Nominal | - | `{KEEP_QUANTITATIVE, KEEP_BACKGROUND, DROP}` |
 | `audit_reason` | Lý do định lượng chấp nhận hoặc tiêu chí loại trừ cụ thể khi đọc toàn văn PDF | Nominal | - | `Chuỗi ký tự mô tả` |
 
-### 2.2. `data/raw/paw_supplementary_agronomy_11.csv` (10 cột)
+### 2.2. `data/processed/paw_supplementary_agronomy_11.csv` (10 cột)
 
 | Tên biến (`column_name`) | Mô tả ý nghĩa y sinh / thống kê | Kiểu dữ liệu | Đơn vị đo lường | Khoảng giá trị hợp lệ |
 | :--- | :--- | :---: | :---: | :--- |
@@ -56,7 +56,7 @@
 | `key_findings_vi` | Kết quả định lượng chính và ngưỡng pH/RONS ghi nhận | Nominal | - | `Chuỗi ký tự tiếng Việt` |
 | `preprocessing_vi` | Quy trình chuẩn bị mẫu sinh học, nước nguồn và hiệu chuẩn cảm biến | Nominal | - | `Chuỗi ký tự tiếng Việt` |
 
-### 2.3. `data/raw/p02_l9_raw_44cells.csv` (11 cột)
+### 2.3. `data/processed/p02_l9_raw_44cells.csv` (11 cột)
 
 | Tên biến (`column_name`) | Mô tả ý nghĩa y sinh / thống kê | Kiểu dữ liệu | Đơn vị đo lường | Khoảng giá trị hợp lệ |
 | :--- | :--- | :---: | :---: | :--- |
@@ -72,7 +72,7 @@
 | `is_printing_duplicate_drop` | Cờ kiểm toán lỗi nhân bản cột in của nhà xuất bản (1 = loại 8 ô da trơn; 0 = giữ 36 ô sạch) | Nominal | - | `{0, 1}` |
 | `audit_note` | Ghi chú đối chiếu nguồn Bảng 5 trang 12 PDF gốc của P02 | Nominal | - | `Chuỗi ký tự mô tả` |
 
-### 2.4. `data/raw/p08_raw_conditions.csv` (10 cột)
+### 2.4. `data/processed/p08_raw_conditions.csv` (10 cột)
 
 | Tên biến (`column_name`) | Mô tả ý nghĩa y sinh / thống kê | Kiểu dữ liệu | Đơn vị đo lường | Khoảng giá trị hợp lệ |
 | :--- | :--- | :---: | :---: | :--- |
