@@ -4,8 +4,8 @@
 **Học phần:** Phương pháp Thống kê và Nền tảng Khoa học Dữ liệu Y sinh (*Biomedical Statistics and Data Science Foundations*)  
 **Trường / Viện:** Đại học Bách khoa Hà Nội (HUST) — Năm học 2026  
 **Nhóm sinh viên thực hiện:**  
-- Phạm Trường Giang — MSSV: `202414495`  
-- Nguyễn Tiến Lộc — MSSV: `202414537`  
+- Thành viên TV1  
+- Thành viên TV2  
 **Giảng viên hướng dẫn:** TS. Trần Anh Vũ  
 **Phiên bản tài liệu:** `v1.0.0` (Tuân thủ Mục 4.1 — *Sổ tay Hướng dẫn Dự án Học phần*)
 

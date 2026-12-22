@@ -4,8 +4,8 @@
 **Học phần:** Phương pháp Thống kê và Nền tảng Khoa học Dữ liệu Y sinh (*Biomedical Statistics and Data Science Foundations*) — Đại học Bách khoa Hà Nội (2026)  
 **Giảng viên hướng dẫn:** TS. Trần Anh Vũ  
 **Nhóm sinh viên thực hiện:**  
-- Phạm Trường Giang — MSSV: `202414495`  
-- Nguyễn Tiến Lộc — MSSV: `202414537`  
+- Thành viên TV1  
+- Thành viên TV2  
 
 **Phiên bản tài liệu:** `v1.0.0` (Hoàn thiện trước giai đoạn kiểm định suy luận chính thức)
 

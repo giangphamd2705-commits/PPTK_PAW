@@ -47,8 +47,8 @@ C_BURGUNDY_HEX = "A6192E"
 FONT_TITLE = "Segoe UI"
 FONT_BODY = "Segoe UI"
 
-SUB_MAP = str.maketrans("₀₁₂₃₄₅₆₇₈₉", "0123456789")
-SUP_MAP = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺", "0123456789\u2212+")
+SUB_MAP = str.maketrans("₀₁₂₃₄₅₆₇₈₉", "01234" "56789")
+SUP_MAP = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺", "01234" "56789\u2212+")
 
 TOKEN_RE = re.compile(r"(_(?:adj|HC3|ORP|rắn)|[₀₁₂₃₄₅₆₇₈₉]+|[⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]+)")
 
@@ -362,11 +362,11 @@ def build_title_slide(prs, layout_title, hust_logo_blob):
     p_sv1 = tf_i.add_paragraph()
     p_sv1.space_after = Pt(2)
     add_rich_runs(p_sv1, "Sinh viên thực hiện:     ", FONT_BODY, 14.0, bold=True, color=C_BURGUNDY)
-    add_rich_runs(p_sv1, "Phạm Trường Giang – 202414495", FONT_BODY, 14.0, bold=False, color=C_TEXT_DARK)
+    add_rich_runs(p_sv1, "Thành viên TV1", FONT_BODY, 14.0, bold=False, color=C_TEXT_DARK)
 
     p_sv2 = tf_i.add_paragraph()
     add_rich_runs(p_sv2, "                                        ", FONT_BODY, 14.0, bold=False, color=C_TEXT_DARK)
-    add_rich_runs(p_sv2, "Nguyễn Tiến Lộc – 202414537", FONT_BODY, 14.0, bold=False, color=C_TEXT_DARK)
+    add_rich_runs(p_sv2, "Thành viên TV2", FONT_BODY, 14.0, bold=False, color=C_TEXT_DARK)
 
 
 def build_content_slide(prs, layout_content, paw_idx, data):
@@ -717,7 +717,7 @@ def build_closing_slide(prs, layout_closing):
     p2.line_spacing = 1.25
     add_rich_runs(
         p2,
-        "GVHD: TS. Trần Anh Vũ\nPhạm Trường Giang (202414495)  •  Nguyễn Tiến Lộc (202414537)",
+        "GVHD: TS. Trần Anh Vũ\nThành viên TV1  •  Thành viên TV2",
         FONT_BODY,
         13.5,
         bold=False,

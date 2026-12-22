@@ -1,7 +1,7 @@
 # HỒ SƠ LƯU TRỮ LỊCH SỬ PROMPT AI (AI PROMPT LOGS)
 
 **Dự án:** Đánh giá định lượng hiệu quả khử khuẩn của nước hoạt hóa plasma (PAW) trên thực phẩm rắn so với môi trường lỏng ($N = 22$ nghiên cứu độc lập; 120 điều kiện PAW đơn thuần)  
-**Nhóm thực hiện:** Phạm Trường Giang (`202414495`) & Nguyễn Tiến Lộc (`202414537`)  
+**Nhóm thực hiện:** Thành viên TV1 & Thành viên TV2  
 **Giảng viên hướng dẫn:** TS. Trần Anh Vũ — Đại học Bách khoa Hà Nội (2026)
 
 ---

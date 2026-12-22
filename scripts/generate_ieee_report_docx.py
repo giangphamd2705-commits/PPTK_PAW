@@ -452,25 +452,25 @@ def build_ieee_report(output_path: Path):
 
     authors = [
         (
-            "Phạm Trường Giang",
+            "TV1",
             "Khoa/Viện chuyên ngành",
             "Đại học Bách khoa Hà Nội",
             "Hà Nội, Việt Nam",
-            "giang.pt2414495@sis.hust.edu.vn",
+            "TV1 (ẩn danh theo quy định repo)",
         ),
         (
-            "Nguyễn Tiến Lộc",
+            "TV2",
             "Khoa/Viện chuyên ngành",
             "Đại học Bách khoa Hà Nội",
             "Hà Nội, Việt Nam",
-            "loc.nt2414537@sis.hust.edu.vn",
+            "TV2 (ẩn danh theo quy định repo)",
         ),
         (
             "Trần Anh Vũ",
             "Giảng viên hướng dẫn",
             "Đại học Bách khoa Hà Nội",
             "Hà Nội, Việt Nam",
-            "vu.trananh@hust.edu.vn",
+            "Đại học Bách khoa Hà Nội",
         ),
     ]
     tbl_auth = doc.add_table(rows=1, cols=3)

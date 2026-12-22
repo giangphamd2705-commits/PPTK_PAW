@@ -4,8 +4,8 @@
 **Học phần:** Phương pháp Thống kê và Nền tảng Khoa học Dữ liệu Y sinh (*Biomedical Statistics and Data Science Foundations*) — Đại học Bách khoa Hà Nội (2026)  
 **Giảng viên hướng dẫn:** TS. Trần Anh Vũ  
 **Nhóm sinh viên thực hiện:**  
-- Phạm Trường Giang — MSSV: `202414495`  
-- Nguyễn Tiến Lộc — MSSV: `202414537`  
+- Thành viên TV1  
+- Thành viên TV2  
 
 **Phiên bản tài liệu:** `v1.0.0` (Đồng bộ 100% nguyên văn với `data/DATA_DICTIONARY.md` và `data/data_dictionary.csv`)
 
@@ -49,7 +49,7 @@ PPTK_PAW/
    - Định dạng chuẩn: `<type>(<scope>): <mô tả ngắn gọn>` với các loại `<type>` gồm `data`, `analysis`, `docs`, `feat`, `fix`, `chore`.
    - Ví dụ: `data(p02): drop 8 duplicated smooth_skin printing cells and retain 36 clean L9 rows`; `analysis(nb03): implement right-censored Gaussian Tobit MLE and 16-round LOSO`.
 3. **Quy trình Issues, Kanban Board & Pull Requests (PR):**
-   - Mọi đầu việc (sàng lọc OpenAlex, làm sạch dữ liệu, viết notebook `01`–`03`, hoàn thiện biểu mẫu `01`–`08`, tạo Claim Register, dựng slide HUST) được tạo thành **GitHub Issue** gán rõ người phụ trách (*Phạm Trường Giang* hoặc *Nguyễn Tiến Lộc*) và theo dõi trên bảng Kanban 4 cột (`To Do` $\rightarrow$ `In Progress` $\rightarrow$ `Review` $\rightarrow$ `Done`) gắn với các **Milestones** theo giai đoạn học phần.
+   - Mọi đầu việc (sàng lọc OpenAlex, làm sạch dữ liệu, viết notebook `01`–`03`, hoàn thiện biểu mẫu `01`–`08`, tạo Claim Register, dựng slide HUST) được tạo thành **GitHub Issue** gán rõ người phụ trách (*TV1* hoặc *TV2*) và theo dõi trên bảng Kanban 4 cột (`To Do` $\rightarrow$ `In Progress` $\rightarrow$ `Review` $\rightarrow$ `Done`) gắn với các **Milestones** theo giai đoạn học phần.
    - Mọi thay đổi trước khi hợp nhất vào `main` đều bắt buộc mở **Pull Request**, liên kết mã Issue (`Closes #<id>`), đính kèm kết quả chạy lại notebook không lỗi và được **ít nhất 01 thành viên còn lại review & approve**.
 4. **Đóng gói Phát hành (GitHub Releases):**
    - Tại mốc hoàn thiện cuối kỳ, nhóm gắn thẻ `v1.0.0` (*Annotated Tag*: `git tag -a v1.0.0 -m "Final reproducible PAW release"`), xuất bản **GitHub Release `v1.0.0`** kèm tệp ghi chú phát hành (`releases/v1.0.0_RELEASE_NOTES.md`) và bảng kiểm xác nhận đủ 10 hạng mục (`releases/SUBMISSION_CHECKLIST_VERIFIED.md`).
@@ -77,7 +77,7 @@ Tệp `requirements.txt` ở thư mục gốc quy định đầy đủ các thư
 > [!IMPORTANT]
 > Toàn bộ 12 bảng dữ liệu và **160 biến số** dưới đây được đồng bộ **chính xác 100% nguyên văn** theo tên cột `snake_case` của [`data/DATA_DICTIONARY.md`](../data/DATA_DICTIONARY.md), [`data/data_dictionary.csv`](../data/data_dictionary.csv), các tệp CSV thực tế trong `data/raw/` và `data/processed/`, cũng như mã nguồn trong `notebooks/01`–`03`.
 
-### 3.1. `data/raw/paw_openalex_screening_40.csv` ($N = 40$, $p = 9$ cột)
+### 3.1. `data/processed/paw_openalex_screening_40.csv` ($N = 40$, $p = 9$ cột)
 
 | Tên biến (`column_name`) | Mô tả ý nghĩa y sinh / thống kê | Kiểu dữ liệu | Đơn vị đo lường | Khoảng giá trị hợp lệ |
 | :--- | :--- | :---: | :---: | :--- |
@@ -91,7 +91,7 @@ Tệp `requirements.txt` ở thư mục gốc quy định đầy đủ các thư
 | `screening_decision` | Kết quả sàng lọc toàn văn 2 vòng (22 KEEP_QUANTITATIVE, 3 KEEP_BACKGROUND, 15 DROP) | Nominal | - | `{KEEP_QUANTITATIVE, KEEP_BACKGROUND, DROP}` |
 | `audit_reason` | Lý do định lượng chấp nhận hoặc tiêu chí loại trừ cụ thể khi đọc toàn văn PDF | Nominal | - | `Chuỗi ký tự mô tả` |
 
-### 3.2. `data/raw/paw_supplementary_agronomy_11.csv` ($N = 11$, $p = 10$ cột)
+### 3.2. `data/processed/paw_supplementary_agronomy_11.csv` ($N = 11$, $p = 10$ cột)
 
 | Tên biến (`column_name`) | Mô tả ý nghĩa y sinh / thống kê | Kiểu dữ liệu | Đơn vị đo lường | Khoảng giá trị hợp lệ |
 | :--- | :--- | :---: | :---: | :--- |
@@ -106,7 +106,7 @@ Tệp `requirements.txt` ở thư mục gốc quy định đầy đủ các thư
 | `key_findings_vi` | Kết quả định lượng chính và ngưỡng pH/RONS ghi nhận | Nominal | - | `Chuỗi ký tự tiếng Việt` |
 | `preprocessing_vi` | Quy trình chuẩn bị mẫu sinh học, nước nguồn và hiệu chuẩn cảm biến | Nominal | - | `Chuỗi ký tự tiếng Việt` |
 
-### 3.3. `data/raw/p02_l9_raw_44cells.csv` ($N = 44$, $p = 11$ cột)
+### 3.3. `data/processed/p02_l9_raw_44cells.csv` ($N = 44$, $p = 11$ cột)
 
 | Tên biến (`column_name`) | Mô tả ý nghĩa y sinh / thống kê | Kiểu dữ liệu | Đơn vị đo lường | Khoảng giá trị hợp lệ |
 | :--- | :--- | :---: | :---: | :--- |
@@ -122,7 +122,7 @@ Tệp `requirements.txt` ở thư mục gốc quy định đầy đủ các thư
 | `is_printing_duplicate_drop` | Cờ kiểm toán lỗi nhân bản cột in của nhà xuất bản (1 = loại 8 ô da trơn; 0 = giữ 36 ô sạch) | Nominal | - | `{0, 1}` |
 | `audit_note` | Ghi chú đối chiếu nguồn Bảng 5 trang 12 PDF gốc của P02 | Nominal | - | `Chuỗi ký tự mô tả` |
 
-### 3.4. `data/raw/p08_raw_conditions.csv` ($N = 6$, $p = 10$ cột)
+### 3.4. `data/processed/p08_raw_conditions.csv` ($N = 6$, $p = 10$ cột)
 
 | Tên biến (`column_name`) | Mô tả ý nghĩa y sinh / thống kê | Kiểu dữ liệu | Đơn vị đo lường | Khoảng giá trị hợp lệ |
 | :--- | :--- | :---: | :---: | :--- |

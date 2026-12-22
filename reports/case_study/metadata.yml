@@ -1,0 +1,10 @@
+slug: "paw_censored_biostatistics"
+chapter: 6
+title: "Phân tích hiệu quả khử khuẩn của nước hoạt hóa plasma với dữ liệu bị chặn giới hạn phát hiện"
+clo: ["CLO2", "CLO3", "CLO4"]
+methods: ["Welch t-test", "Mann-Whitney U", "Fisher exact", "Log-Rank", "Right-censored Tobit MLE", "OLS-HC3", "LOOCV"]
+difficulty: "trung bình"
+duration_minutes: 90
+approval:
+  instructor: ""
+  date: ""
